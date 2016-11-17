@@ -4,7 +4,7 @@
 
 「BLAST自由自在」
 
-[公式HP@基生研](http://www.nibb.ac.jp/training/2016-2nd/)　{要変更}
+[公式HP@基生研](http://www.nibb.ac.jp/training/2016-3rd/)
 
 ## 宿題
 
