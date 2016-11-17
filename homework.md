@@ -47,13 +47,14 @@ accession no.: XM_002716705 はウサギのオートファジー遺伝子ATG3で
 * [NCBI BLAST website](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
 
 1) BLASTのトップヒットのマウスタンパク質は何ですか？
-2) トップヒトのタンパク質とqueryとの、アミノ酸のペアワイズアライメントを示しなさい。
+
+2) トップヒットのタンパク質とqueryとの、アミノ酸のペアワイズアライメントを示しなさい。
 
 （コースでは同じ解析をCUIで行い、GUIでの結果、操作と比較します。）
 
 ## 遺伝子アノテーションに関する宿題
 
-ホモログ(homolog)、オーソログ(ortholog)、パラログ(paralog) の語の定義を調べ、理解しなさい。
+ホモログ(homolog)、オーソログ(ortholog)、パラログ(paralog) の語の定義を調べなさい。
 
 
 
