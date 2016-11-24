@@ -75,4 +75,4 @@ Programing
 
 コース受講後にアンケートにご協力ください。よろしくお願いいたします。
 
-https://goo.gl/forms/EfASyDKeci5DJuYE3
+https://goo.gl/forms/fqhB2D87fxAkFxl63
