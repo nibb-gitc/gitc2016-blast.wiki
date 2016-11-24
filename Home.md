@@ -72,4 +72,5 @@ Programing
 [[Tips]]
 
 ## アンケート
+コース受講後にアンケートにご協力ください。よろしくお願いいたします。
 https://goo.gl/forms/wUwyNyudqKSqOdUb2
