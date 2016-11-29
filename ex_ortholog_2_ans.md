@@ -1,7 +1,9 @@
 ## 演習問題解答
 
 ### 演習問題1
-1.
+
+1)
+
   1. sceに対するBLASTインデックスの作成
 
         % makeblastdb –in sce –dbtype prot –parse_seqids
@@ -28,14 +30,13 @@
 
   4. 結果ファイルの行数をカウント
 
-
         % wc sce-spo.blast spo-sce.blast
-
           32049  384588 2480991 sce-spo.blast
           31897  382764 2468963 spo-sce.blast
           63946  767352 4949954 合計
 
-2. 
+2) 
+
   1. スコア順にソート
 
           % sort –k 12,12nr spo-sce.blast > spo-sce.blast.sorted
@@ -82,7 +83,6 @@
           % blastp –db sce –query sce –outfmt “6 std qlen slen” –evalue 0.001 –num_threads 4 > sce-sce.blast
 
   3. クラスタ計算機で実行する場合はqsub用のバッチファイルの変数設定の部分を以下のように編集してからサブミットする。結果はblastout_sce-sceディレクトリに格納されるので、それらをまとめてsce-sce.blastとして保存する。
-
 ~~~
 DB=sce
 SEQDIR=query_sce
@@ -90,14 +90,15 @@ OUTPUTDIR=blastout_sce-sce
 OPTIONS=(-outfmt “6 std qlen slen” -evalue 0.001)
 ~~~
 
-出力ファイルは、通常のformat 6のタブ区切り出力の後の13カラム目以降に、クエリの長さとサブジェクトの長さのカラムが加わっている。
+  出力ファイルは、通常のタブ区切り出力の後、13カラム目以降にクエリの長さとサブジェクトの長さのカラムが加わっている。
 
-  1. awkで実行する場合
+2) awkで実行する場合
 
-        % awk ‘$12 <= 1e-10 && ($8-$7+1)/$13 >= 0.6 && ($10-$9+1)/$14 >= 0.6 {print}’ blastout.sce-sce > blastout.sce-
+      % awk '$12 <= 1e-10 && ($8-$7+1)/$13 >= 0.6 && ($10-$9+1)/$14 >= 0.6 {print}' blastout.sce-sce \
+           > blastout.sce-sce.filtered
 
 
-  2. クラスタリング
+3) クラスタリング
 
-        % slink.pl blastout.sce-sce.filtered > blasotut.sce-sce.hclust
-        % add_title.pl –fasta_files=sce sce-sce.hclust > sce-sce.hclust_title
+      % slink.pl blastout.sce-sce.filtered > blasotut.sce-sce.hclust
+      % add_title.pl –fasta_files=sce sce-sce.hclust > sce-sce.hclust_title
