@@ -80,7 +80,7 @@
 
   2. ローカルの計算機で直接実行する場合は以下を実行
             
-        % blastp –db sce –query sce –outfmt “6 std qlen slen” –evalue 0.001 –num_threads 4 > sce-sce.blast
+       % blastp –db sce –query sce –outfmt “6 std qlen slen” –evalue 0.001 –num_threads 4 > sce-sce.blast
 
   3. クラスタ計算機で実行する場合はqsub用のバッチファイルの変数設定の部分を以下のように編集してからサブミットする。結果はblastout_sce-sceディレクトリに格納されるので、それらをまとめてsce-sce.blastとして保存する。
 ~~~
