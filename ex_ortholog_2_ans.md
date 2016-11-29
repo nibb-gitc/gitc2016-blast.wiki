@@ -16,7 +16,7 @@
 
     1. split_seq.plを使ってspoファイルを分割する
 
-            % split_seq.pl spo
+            % ./split_seq.pl spo
 
     2. qsub_blast.sh をファイル名 qsub_blast.spo-sce.shに変更。編集して、検索対象DB名をsceにする。
 
@@ -43,19 +43,19 @@
 
   2. 双方向ベストヒットをとる
 
-          % bbh.pl spo-sce.blast.sorted > spo-sce.bbh
+          % ./bbh.pl spo-sce.blast.sorted > spo-sce.bbh
 
   3. 双方向ベストヒットをとる（条件を緩めたバージョン）
 
-          % bbh2.pl spo-sce.blast.sorted >spo-sce.bbh2
+          % ./bbh2.pl spo-sce.blast.sorted >spo-sce.bbh2
 
   4. sce-spo.bbh2の結果をクラスタリングする
 
-          % slink.pl spo-sce.bbh2 > spo-sce.oclust
+          % ./slink.pl spo-sce.bbh2 > spo-sce.oclust
 
   5. タイトルをつける
 
-          % add_title.pl –fasta_files=sce.spo sce-spo.oclust > spo-sce.oclust_title
+          % ./add_title.pl –fasta_files=sce.spo sce-spo.oclust > spo-sce.oclust_title
 
 3)
 
@@ -100,5 +100,5 @@ OPTIONS=(-outfmt “6 std qlen slen” -evalue 0.001)
 
 3) クラスタリング
 
-      % slink.pl blastout.sce-sce.filtered > blasotut.sce-sce.hclust
-      % add_title.pl –fasta_files=sce sce-sce.hclust > sce-sce.hclust_title
+      % ./slink.pl blastout.sce-sce.filtered > blasotut.sce-sce.hclust
+      % ./add_title.pl –fasta_files=sce sce-sce.hclust > sce-sce.hclust_title
