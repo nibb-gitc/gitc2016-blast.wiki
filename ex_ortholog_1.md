@@ -19,7 +19,7 @@
 
 5. スクリプトsplit_seq.plを使って配列を分割する
 
-    `% split_seq.pl sce`
+    `% ./split_seq.pl sce`
 
 6. query_sce というディレクトリとqsub_blast.shというファイルができていることを確認する
 
@@ -33,7 +33,7 @@
 
 7. ジョブをサブミットする
 
-    `% qsub –q blast qsub.blast.sce-spo.sh`
+    `% qsub –q blast qsub_blast.sce-spo.sh`
 
 8. qstat でジョブの実行状況を確認
 
@@ -53,17 +53,17 @@
 
 2. 双方向ベストヒットをとる
 
-    `% bbh.pl sce-spo.blast.sorted > sce-spo.bbh`
+    `% ./bbh.pl sce-spo.blast.sorted > sce-spo.bbh`
 
 2. 双方向ベストヒットをとる（条件を緩めたバージョン）
 
-    `% bbh2.pl sce-spo.blast.sorted >sce-spo.bbh2`
+    `% ./bbh2.pl sce-spo.blast.sorted >sce-spo.bbh2`
 
 3. sce-spo.bbh2の結果をクラスタリングする
 
-    `% slink.pl sce-spo.bbh2 > sce-spo.oclust`
+    `% ./slink.pl sce-spo.bbh2 > sce-spo.oclust`
 
 4. タイトルをつける
 
-    `% add_title.pl –fasta_files=sce.spo sce-spo.oclust > sce-spo.oclust_title`
+    `% ./add_title.pl –fasta_files=sce.spo sce-spo.oclust > sce-spo.oclust_title`
  
