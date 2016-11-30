@@ -24,8 +24,10 @@ coming soon
 
 ### 練習問題・実戦演習
 
-* [[exercises]]
-* [[実戦演習1|ex-annotation]] -- 遺伝子レパートリーのアノテーション
+* [[練習問題|exercises]] -- Local BLAST 練習問題
+* [[実戦演習1|ex-annotation]] -- 応用編１：遺伝子レパートリーのアノテーション
+* [[実戦演習2-1|ex_ortholog_1]] -- 応用編２：オーソログ解析１
+* [[実戦演習2-2|ex_ortholog_2]] -- 応用編２：オーソログ解析２
 
 ### Errata
 
