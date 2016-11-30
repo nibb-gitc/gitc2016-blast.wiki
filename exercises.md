@@ -44,7 +44,20 @@ Q3: blastnの-taskオプションを変えて結果がどう変わるか。blast
 
 ## ex 4-4: BLASTP homolog candidate search
 
+blastp の練習。
+
+大隅先生は酵母のオートファジー遺伝子を13同定した。以下の、ScATGgenes.aa.fasta　は、その13の酵母オートファジータンパク質のアミノ酸配列である。これらオートファジー遺伝子の線虫ホモログを探索したい。Cele.T00019.pep は線虫の全タンパク質の配列セットである。ホモログを正確に同定するにはオーソログ解析を行う必要が有るが、今回は簡単のため、ベストヒットを「ホモログ候補」と見なす。
+
+* query: ScATGgenes.aa.fasta
+* db: Cele.T00019.pep
+
+Q1: BLASTPの結果から、13の酵母に対応する線虫ホモログをそれぞれ列記せよ。
+
+Q2: (option) Q1の結果を文献で確認せよ。http://www.wormbook.org/chapters/www_autophagy/autophagy.html
+
 ## ex 4-5: BLASTX: annotating RNA-seq de novo assembled contigs
+
+
 
 ## ex 4-6: tblastn: mapping proteins to a genome
 
