@@ -76,6 +76,8 @@ Programing
 
 ## アンケート
 
+コース受講後にアンケートにご協力下さい。
+
 ※ 回答はお一人様一回でお願いします。
 
 https://goo.gl/forms/RwPC9Ylvoeq4oSYu1
