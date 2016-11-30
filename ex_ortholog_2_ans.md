@@ -59,9 +59,9 @@
 
 3)
 
-  1. 1カラム目と2カラム目を入れ替える
+  1. 1カラム目と2カラム目を入れ替える。出力のフィールドセパレータ(OFS)は、awkではデフォルトではスペースなので、はじめにそれをタブ（"\t"）に変更する。
 
-          % awk ‘{print $2,$1,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12}’ spo-sce.blast > spo-sce.blast.rev
+          % awk 'BEGIN{OFS="\t"}{print $2,$1,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12}' spo-sce.blast > spo-sce.blast.rev
 
   2. ２つのファイルを連結
 
@@ -71,6 +71,10 @@
 
           % sort –k 12,12nr sce-spo.blast.concat | sort –k 1,2 –s –u > sce-spo.blast2
 
+      awkを使った別解
+
+          % sort –k 1,2 -k 12,12nr sce-spo.blast.concat | \
+               awk '$1 != prev1 || $2 != prev2 {print; prev1=$1; prev2=$2}' > sce-spo.blast2
 
 ### 演習問題2
 
