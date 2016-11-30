@@ -39,42 +39,42 @@
 
   1. スコア順にソート
 
-          % sort –k 12,12nr spo-sce.blast > spo-sce.blast.sorted
+        % sort –k 12,12nr spo-sce.blast > spo-sce.blast.sorted
 
   2. 双方向ベストヒットをとる
 
-          % ./bbh.pl spo-sce.blast.sorted > spo-sce.bbh
+        % ./bbh.pl spo-sce.blast.sorted > spo-sce.bbh
 
   3. 双方向ベストヒットをとる（条件を緩めたバージョン）
 
-          % ./bbh2.pl spo-sce.blast.sorted >spo-sce.bbh2
+        % ./bbh2.pl spo-sce.blast.sorted >spo-sce.bbh2
 
   4. sce-spo.bbh2の結果をクラスタリングする
 
-          % ./slink.pl spo-sce.bbh2 > spo-sce.oclust
+        % ./slink.pl spo-sce.bbh2 > spo-sce.oclust
 
   5. タイトルをつける
 
-          % ./add_title.pl –fasta_files=sce.spo sce-spo.oclust > spo-sce.oclust_title
+        % ./add_title.pl –fasta_files=sce.spo sce-spo.oclust > spo-sce.oclust_title
 
 3)
 
   1. 1カラム目と2カラム目を入れ替える。出力のフィールドセパレータ(OFS)は、awkではデフォルトではスペースなので、はじめにそれをタブ（"\t"）に変更する。
 
-          % awk 'BEGIN{OFS="\t"}{print $2,$1,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12}' spo-sce.blast > spo-sce.blast.rev
+        % awk 'BEGIN{OFS="\t"}{print $2,$1,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12}' spo-sce.blast > spo-sce.blast.rev
 
   2. ２つのファイルを連結
 
-          % cat sce-spo.blast spo-sce.blast.rev > sce-spo.blast.concat
+        % cat sce-spo.blast spo-sce.blast.rev > sce-spo.blast.concat
 
   3. ファイルをスコア順にソートした後、1カラム目と2カラム目（＝2つのエントリー名）(-k 1,2)で安定的に(-s)ソートして、最初の行（＝スコアが最大の行）のみを出力する(-u)
 
-          % sort –k 12,12nr sce-spo.blast.concat | sort –k 1,2 –s –u > sce-spo.blast2
+        % sort –k 12,12nr sce-spo.blast.concat | sort –k 1,2 –s –u > sce-spo.blast2
 
       awkを使った別解
 
-          % sort –k 1,2 -k 12,12nr sce-spo.blast.concat | \
-               awk '$1 != prev1 || $2 != prev2 {print; prev1=$1; prev2=$2}' > sce-spo.blast2
+        % sort –k 1,2 -k 12,12nr sce-spo.blast.concat | \
+             awk '$1 != prev1 || $2 != prev2 {print; prev1=$1; prev2=$2}' > sce-spo.blast2
 
 ### 演習問題2
 
