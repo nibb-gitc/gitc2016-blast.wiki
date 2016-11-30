@@ -76,3 +76,5 @@ blastn応用例
 * query: query: yCRISPR.fas
 * db: dmel-all-chromosome-r6.13.fasta
 
+***
+[[解答例|exercises_answers]]
