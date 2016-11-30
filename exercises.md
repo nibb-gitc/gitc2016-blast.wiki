@@ -57,8 +57,22 @@ Q2: (option) Q1の結果を文献で確認せよ。http://www.wormbook.org/chapt
 
 ## ex 4-5: BLASTX: annotating RNA-seq de novo assembled contigs
 
-
+（省略。実戦演習１で詳しく勉強する。）
 
 ## ex 4-6: tblastn: mapping proteins to a genome
 
+ゲノムのアセンブルが完了した後、どこにどのような遺伝子がコードされているか遺伝子予測・アノテーションする戦略のひとつとして、近縁種の遺伝子をゲノムにマッピングする方法がある。ここでは、Buchneraのゲノムのどこにdnakがコードされているかを大腸菌の配列をもとに予測する。（ブフネラと大腸菌はともにγプロテオバクテリアに属する近縁なバクテリアである）。
+
+* query: Ec_dnak.pep.fasta
+* db: buchnera.genome.fasta
+
+
 ## ex 4-7: blastn: CRISPR off-target check
+
+blastn応用例
+
+キイロショウジョウバエ yellow geneをCRISPR/Cas9 ゲノム編集によりノックアウトするために、TTTTGGACACTGGAACCGNGG　をターゲットサイトとするsgRNAを設計した。off-targetがサイトがゲノム上のほかにないか調べたい。
+
+* query: query: yCRISPR.fas
+* db: dmel-all-chromosome-r6.13.fasta
+
