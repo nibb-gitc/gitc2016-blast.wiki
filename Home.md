@@ -25,6 +25,7 @@ coming soon
 ### 練習問題・実戦演習
 
 * [[exercises]]
+* [[ex-annotation|実戦演習1]] -- 遺伝子レパートリーのアノテーション
 
 ### Errata
 
