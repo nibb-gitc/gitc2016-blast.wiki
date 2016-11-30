@@ -64,14 +64,14 @@ ARGF.each do |l|
 end
 ```
 
-<code>
+```
 ruby extract_bestHSP_blastfmt6.rb MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.blout6.txt \ 
   > MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt
-</code>
+```
 
-==== Retrieve description line ====
+### Retrieve description line
 
-<code>
+```
 $ cut -f 2 MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt \
   > MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt.hitids
 
@@ -79,14 +79,15 @@ $ blastdbcmd -db dmel-all-translation-r6.13.fasta \
   -entry_batch MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt.hitids \
   -outfmt "%i	%t" \
   > MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt.hitids.desc
-</code>
+```
 
 ふたつのファイルをマージしたければ
-<code>
-$ paste MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt.hitids.desc
-</code>
 
-==== GO term assignment ====
+```
+$ paste MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt.hitids.desc
+```
+
+### GO term assignment
 
 Look at ''gene_association.fb''
 
@@ -98,27 +99,28 @@ fasta header lineにfbgn idが必ず記載されている。
 
 fbgn idのみ抽出する。いろいろ方法はあるが今回はgrepコマンドを使う。
 
-<code>
+```
 $ grep -o --perl "FBgn\d+" MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt.hitids.desc 
   > tmp.fbgn
 
 $ paste MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.txt tmp.fbgn 
   > MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.fbgn.txt
 
-</code>
+```
 
 [MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.fbgn.txt]
-<code>
+```
 M0021821_MEGCR01        FBpp0311879     75.504  645     137     8       1       633     80      715     0.0     1021    FBgn0029128
 M0021843_MEGCR01        FBpp0311959     34.887  751     415     18      1       695     82      814     5.53e-136       420     FBgn0263005
 M0021845_MEGCR01        FBpp0289196     70.126  713     164     3       85      749     73      784     0.0     1063    FBgn0259247
 M0021854_MEGCR01        FBpp0084786     70.579  656     181     6       126     776     204     852     0.0     947     FBgn0039632
 ...
-</code>
+```
 
 3-1-2: assign GO terms
 
-<file ruby assign_go.rb>
+[file ruby assign_go.rb]
+```ruby
 input = ARGV[0]
 nth_geneid = 12
 
@@ -146,19 +148,19 @@ File.open(input).each do |l|
   gos = gene2go.fetch(fbgn,[]).sort.uniq
   puts [a, gos.join(";")].flatten.join("\t")
 end
-</file>
+```
 
-<code>
+```
 ruby assign_go.rb MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.fbgn.txt \
  > MEGCR_proteins400.pep.vs.dmel-all-translation-r6.13.top.fbgn.go.txt
-</code>
+```
 
-<code>
+```
 M0021821_MEGCR01        FBpp0311879     75.504  645     137     8       1       633     80      715     0.0     1021    FBgn0029128     GO:0003383;GO:0003674;GO:0007015;GO:0007160;GO:0016324;GO:0016476
 M0021843_MEGCR01        FBpp0311959     34.887  751     415     18      1       695     82      814     5.53e-136       420     FBgn0263005     GO:0008376;GO:0019233;GO:0032580
 M0021845_MEGCR01        FBpp0289196     70.126  713     164     3       85      749     73      784     0.0     1063    FBgn0259247     GO:0005507;GO:0016491;GO:0040003;GO:0055114
 ...
-</code>
+```
 
 done!
 
