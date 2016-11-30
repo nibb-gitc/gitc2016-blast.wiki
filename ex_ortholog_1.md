@@ -88,7 +88,7 @@
         % make
         % make test   （テストデータを使った実行テスト）
 
-3. build_inputの下に、サンプルデータとして、myco (Mycoplasma3種の遺伝子配列のFASTA形式ファイル) が置いてある。これを使ってオーソログクラスタリングを実行してみる。
+3. build_inputの下に、サンプルデータとして、myco (Mycoplasma3種の遺伝子配列のFASTA形式ファイル) が置いてある。これを使ってオーソログクラスタリングを実行してみよう。
  
         % cd build_input
         % make              （総当たりblastの実行, 結果をdomclust入力ファイルへ変換）
