@@ -96,7 +96,7 @@
 
   クラスタリング結果が myco.clustout, そのツリー表示が myco.clustreeというファイルとして作成される。
 
-4. FASTA形式の配列ファイル _file_ および、その総当たりBLAST検索結果 _file_.blast があるとき、これらのファイルをこのディレクトリにコピーして make NAME=_file_ clusteringとすると、クラスタリングを実行できる。たとえば、演習問題2で作成する出芽酵母遺伝子sceの総当たりBLAST検索結果を使って、以下のようにパラログクラスタリングを行うことができる。
+4. FASTA形式の配列ファイル _file_ および、その総当たりBLAST検索結果 _file_.blast があるとき、これらのファイルをこのディレクトリにコピーして make NAME=_file_ clusteringとすると、クラスタリングを実行できる (BLAST結果がない場合はBLAST検索が行われる）。たとえば、演習問題2で作成する出芽酵母遺伝子sceの総当たりBLAST検索結果を使って、以下のようにパラログクラスタリングを行うことができる。
 
         % cp ~/ex_ortholog/sce .
         % cp ~/ex_ortholog/sce-sce.blast sce.blast
