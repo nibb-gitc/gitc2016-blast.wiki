@@ -14,6 +14,7 @@ blastn -query Dmel_nos-PA.nuc.fasta  -db dmel-all-chromosome-r6.13.fasta -evalue
 ## ex 4-2: mapping a PacBio read to a genome
 
 ```
+makeblastdb -in buchnera.genome.fasta -dbtype nucl -parse_seqids
 blastn -query pacbio_example.fa -db buchnera.genome.fasta -outfmt 6  -evalue 1.0e-20 -soft_masking yes -task blastn
 ```
 
