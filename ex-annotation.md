@@ -21,6 +21,7 @@
 
 2) D. melanogaster ホモログのGene Ontology (GO) termをソラマメアブラムシにアサインする。
 
+戦略１の解析は、Mac, bias4どちらでも可能。
 
 ### data 
 
@@ -171,6 +172,8 @@ NCBI nr (non-redundant protein database) に対するBLAST検索を行う。
 * 1) NCBI nrに対するBLAST検索を行う。ただし、今回は計算済みのタブ区切りテキストを提供する。
 * 2) description line を取得する。
 * 3) トップヒットした配列の生物種とtaxonomy information を得る。
+
+戦略２の解析はnrデータベースが整備されているbias4で行うこと。
 
 ### data
 
