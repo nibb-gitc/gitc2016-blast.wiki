@@ -210,10 +210,10 @@ $cut -f 2 MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt6.txt > tmp.ids
 $blastdbcmd -target_only -db nr -entry_batch tmp.ids -outfmt "%i   %t      %T %S      %K" > tmp.ann
 ```
 
-行がずれないように、wcでtmp.descとtmp.idsの行数が一致する事を確認しておく。（実践上は、スクリプトを書いて行のズレなどのエラーを防止するコードを入れておくほうがよい。）
+行がずれないように、wcで　tmp.ann とtmp.idsの行数が一致する事を確認しておく。（実践上は、スクリプトを書いて行のズレなどのエラーを防止するコードを入れておくほうがよい。）
 
 ```
-paste MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt6.txt tmp.desc \
+paste MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt6.txt tmp.ann \
   > MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt6.ann.txt
 ```
 
