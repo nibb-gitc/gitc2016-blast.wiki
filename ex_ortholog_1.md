@@ -2,7 +2,9 @@
 
 1. 生物情報解析システムにログインする
 
-        % ssh bias4.nibb.ac.jp
+        % ssh NAME@bias4.nibb.ac.jp
+
+NAME はそれぞれのユーザー名
 
 1. 実習用ディレクトリ ex_ortholog を作成してそこに移動する。本実習で使用するPerl スクリプトをscriptsディレクトリから、データを dataディレクトリから、それぞれコピーまたはシンボリックリンクする。
 
