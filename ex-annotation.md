@@ -183,7 +183,16 @@ NCBI nr (non-redundant protein database) に対するBLAST検索を行う。
 
 MEGCR_proteins400.pep.fasta をNCBI nrに対すしてBLAST検索を行った結果。検索条件は、outfmt = 7; 各queryの検索につきトップ10ヒット。
 
-（注）data ディレクトリから漏れていることがわかったので、以下からダウンロードしてください。( https://github.com/nibb-gitc/gitc2016-blast/raw/master/data2/MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt7.txt.gz )
+（注）data ディレクトリから漏れていることがわかったので、以下からダウンロードしてください。( https://github.com/nibb-gitc/gitc2016-blast/raw/master/data2/MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt7.txt.gz ) コマンドラインでのファイルのダウンロードは wget コマンドが便利。
+
+``` 
+wget [URL]
+```
+今回のケースでは、
+
+```
+wget --no-check-certificate https://github.com/nibb-gitc/gitc2016-blast/raw/master/data2/MEGCR_proteins400.pep.fasta.vs.nr.blast.fmt7.txt.gz
+```
 
 ### prep
 
