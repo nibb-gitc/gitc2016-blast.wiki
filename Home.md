@@ -17,7 +17,8 @@
 
 ### 講義資料
 
-coming soon
+[講義資料 PDF (color)]
+(https://github.com/nibb-gitc/gitc2016-blast/raw/master/BLAST_NIBB2016_textbook.pdf)
 
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
