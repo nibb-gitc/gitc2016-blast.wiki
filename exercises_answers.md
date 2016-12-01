@@ -8,7 +8,8 @@
 makeblastdb -in dmel-all-chromosome-r6.13.fasta -dbtype nucl -parse_seqids
 blastn -query Dmel_nos-PA.nuc.fasta  -db dmel-all-chromosome-r6.13.fasta -evalue 1.0e-20 -outfmt 6
 ```
-さらに、結果テーブルを座標でソートする。
+
+（発展）さらに、結果テーブルを座標でソートするとよいだろう。
 
 ## ex 4-2: mapping a PacBio read to a genome
 
