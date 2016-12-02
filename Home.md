@@ -30,6 +30,12 @@
 * [[実戦演習2-1|ex_ortholog_1]] -- 応用編２：オーソログ解析１
 * [[実戦演習2-2|ex_ortholog_2]] -- 応用編２：オーソログ解析２
 
+練習用のデータセット
+* http://133.48.62.157/download/gitc2016blast/data.tgz
+
+練習用のスクリプト
+* * http://133.48.62.157/download/gitc2016blast/scripts.tgz
+
 ### Errata
 
 * [[Errata]]
